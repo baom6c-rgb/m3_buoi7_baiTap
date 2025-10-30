@@ -1,0 +1,160 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Toàn trang */
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+/* Dàn bố cục tổng */
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* HEADER */
+.header {
+    background: white;
+    border-bottom: 1px solid #ddd;
+    padding: 10px 30px;
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.logo .highlight {
+    color: #e53935;
+}
+
+/* MENU NAV */
+.nav {
+    background: #fff;
+    padding: 10px;
+    text-align: center;
+    border-bottom: 2px solid #ccc;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #000;
+    margin: 0 10px;
+    font-size: 15px;
+}
+
+.nav a:hover {
+    font-weight: bold;
+    color: #e53935;
+}
+
+/* CONTENT LAYOUT */
+.content {
+    display: flex;
+    margin: 20px;
+    gap: 20px;
+    align-items: stretch; /* đảm bảo 2 cột cao bằng nhau */
+}
+
+
+/* LEFT */
+.left {
+    flex: 1;
+    background: #fff;
+    border: 1px solid #ddd;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+/* Video item trong cột trái */
+.video-item {
+    display: flex;
+    border-bottom: 1px solid #eee;
+    padding: 10px;
+    margin: 0; /* bỏ margin để tràn hết vùng trong */
+}
+
+.video-item:last-child {
+    border-bottom: none;
+}
+
+.video-item img {
+    width: 45%;
+    height: 80px;
+    object-fit: cover;
+}
+
+.video-item .info {
+    padding-left: 10px;
+    flex: 1;
+}
+
+.video-item h4 {
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 4px;
+}
+
+.video-item p {
+    font-size: 12px;
+    color: #777;
+}
+
+/* RIGHT */
+.right {
+    flex: 2.5;
+    background: #fff;
+    padding: 15px;
+    border: 1px solid #ddd;
+}
+
+.right h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.right h4 {
+    margin-top: 15px;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.right p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Footer nằm sát đáy */
+.footer {
+    text-align: center;
+    background: #eee;
+    color: #333;
+    padding: 15px;
+    font-size: 13px;
+    border-top: 1px solid #ccc;
+    margin-top: auto;  /* 🔥 quan trọng */
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .content {
+        flex-direction: column;
+    }
+
+    .left, .right {
+        flex: 100%;
+    }
+
+    .video-item img {
+        width: 100px;
+        height: 70px;
+    }
+}

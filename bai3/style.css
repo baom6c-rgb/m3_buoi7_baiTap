@@ -1,0 +1,138 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eee;
+}
+
+/* Header */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #222;
+    color: white;
+    padding: 0 20px;
+    height: 60px;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.menu a {
+    color: #ccc;
+    text-decoration: none;
+    padding: 20px 15px;
+    display: inline-block;
+}
+
+.menu a.active,
+.menu a:hover {
+    background-color: #111;
+    color: white;
+}
+
+.login {
+    color: #ccc;
+    cursor: pointer;
+}
+
+/* Container Layout */
+.container {
+    display: flex;
+    background: #f9f9f9;
+}
+
+/* Sidebar trái */
+.sidebar.left {
+    flex: 1;
+    background: #f1f1f1;
+    padding: 30px 20px;
+}
+
+.sidebar.left a {
+    display: block;
+    color: #337ab7;
+    text-decoration: none;
+    margin-bottom: 15px;
+}
+
+/* Main content */
+.main {
+    flex: 3;
+    background: white;
+    padding: 40px;
+}
+
+.main h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.main p {
+    color: #333;
+    line-height: 1.6;
+}
+
+.main hr {
+    margin: 25px 0;
+    border: 0;
+    border-top: 1px solid #eee;
+}
+
+/* Sidebar phải */
+.sidebar.right {
+    flex: 1;
+    background: #f1f1f1;
+    padding: 30px 20px;
+}
+
+.ads {
+    background: #eee;
+    border: 1px solid #ddd;
+    text-align: center;
+    padding: 40px;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+/* Footer */
+.footer {
+    background: #555;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-weight: bold;
+}
+
+/* Responsive */
+@media screen and (max-width: 900px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .sidebar.left,
+    .sidebar.right {
+        flex: 100%;
+        padding: 20px;
+    }
+
+    .main {
+        flex: 100%;
+    }
+
+    .header {
+        flex-wrap: wrap;
+        text-align: center;
+    }
+
+    .menu a {
+        padding: 10px;
+    }
+}
